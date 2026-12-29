@@ -1,0 +1,27 @@
+# dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+*.local
+.env
+.env.*
+
+# logs & editor
+*.log
+npm-debug.log*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# dokumen pribadi / berkas besar (tidak ikut repo aplikasi)
+/*.mp4
+/*.pdf
+/*.docx
+/*.docx.*
+/*.mwb
+/*.mwb.*
+/*.png
+/*.jpg
+/*.txt
+/DB_KUAHKUWI.sql
